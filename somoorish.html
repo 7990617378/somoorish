@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Somoorish</title>
+    <link rel="icon"
+        href="https://somoorish.com.au/cdn/shop/files/Black_and_Yellow_Simple_Bold_Pregnant_Driver_On_Board_Icon_Landscape_Rectangle_Sticker.png?v=1741596974&width=240">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<style>
+    * {
+        margin: 0;
+        font-family:Verdana, Geneva, Tahoma, sans-serif;
+    }
+
+    .main {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    i{
+        margin-top: 50px;
+        font-size: 20px;
+        position: sticky;
+    }
+
+    #search {
+        padding-left: 200px;
+    }
+
+    .main img {
+        padding-left: 400px;
+        height: 100px;
+        width: 200px;
+    }
+
+    #user {
+        padding-left: 400px;
+    }
+
+    #cart {
+        margin-right: 100px;
+        padding-right: 60px;
+    }
+
+    ul {
+        display: flex;
+        gap: 25px;
+        justify-content: center;
+    }
+
+    .parent li {
+        list-style: none;
+        position: relative;
+        padding: 10px;
+    }
+
+    .child {
+        padding: 10px;
+        border-radius: 9px;
+        display: none;
+        position: absolute;
+        top: 40px;
+        background-color: #9D274A;
+        width: 200px;
+        height: auto;
+        z-index: 1;
+    }
+
+    .child a {
+        color: white;
+        font-size: 20px;
+    }
+
+    .parent li:hover .child {
+        display: block;
+    }
+
+    a {
+        text-decoration: none;
+        color: black;
+        font-size: 15px;
+    }
+
+    a:hover {
+        font-weight: bold;
+        text-decoration: underline;
+    }
+
+    .img1 {
+        margin: 0;
+        height: auto;
+        width: 100%;
+    }
+
+    .box {
+        position: absolute;
+        top: 200px;
+        left: 850px;
+        background-color: #9D274A;
+        height: auto;
+        width: 400px;
+        align-content: center;
+        border-radius: 25px;
+        color: white;
+        padding: 30px;
+        font-size: 15px;
+        animation-name: example;
+        animation-duration: 0.9s;
+    }
+    @keyframes example{
+        0%{left:850px; top:220px}
+        100%{left: 850px; top: 200px;}
+    }
+    .submit {
+        background-color: #9D274A;
+        border: 2px solid white;
+        border-radius: 50px;
+        color: white;
+        margin-top: 20px;
+        margin-left: 90px;
+        font-size: 15px;
+        width: 200px;
+        height: 60px;
+    }
+    .submit:hover{
+        border-width: 3px;
+        cursor: pointer;
+    }
+    .title{
+        margin:  30px 0 0 200px;
+    }
+    .products {
+        display: flex;
+        gap: 30px;
+        margin: 30px 200px;
+    }
+
+    .products img {
+        padding: 20px;
+        width: 200px;
+        height: 300px;
+        transition-duration: 1s;
+    }
+
+    .products div {
+        box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+        border-radius: 20px;
+        width: 300px;
+        height: 500px;
+        border: 2px solid rgb(61, 60, 60);
+    }
+    .products a{
+        font-size: 14px;
+        padding: 20px 30px 0 30px;
+        font-weight: bold;
+    }
+    .products p {
+        font-size: 15px;
+        padding: 10px 30px;
+    }
+
+    .products input {
+        font-size: 15px;
+        border: 1px solid black;
+        border-radius: 30px;
+        height: 50px;
+        width: 200px;
+        margin: 10px 25px;
+        background-color: #FFFFFF;
+    }
+    .products div:hover img{
+        transform: scale(1.1);
+    }
+    .products div:hover a{
+        text-decoration: underline;
+    }
+    .products input:hover{
+        border: 3px solid black;
+    }
+    .footer{
+        background-color: #9D274A;
+        color: #FFFFFF;
+        text-align: center;
+        height: 500px;
+    }
+    .footer h1{
+        font-size: 40px;
+        padding: 10px;
+    }
+    .footer p{
+        font-size: 15px;
+        padding: 20px;
+    }
+    .mail{
+        margin: 20px;
+        width: 400px;
+        height: 40px;
+        border-radius: 30px;
+        border: 1px solid white;
+        background-color: transparent;
+    }
+    .mail:hover{
+        border-width: 2px;
+    }
+    ::placeholder{
+        color: white;
+        padding-left: 20px;
+    }
+    .sub{
+        margin: 30px;
+        width: 170px;
+        height: 40px;
+        border-radius: 30px;
+        border: none;
+        background-color: #4524DB;
+        color: white;
+        font-size: 15px;
+    }
+    .sub:hover{
+        background-color: #5331e7;
+    }
+</style>
+<body>
+    <div class="main">
+        <i id="search" class="fa-solid fa-magnifying-glass"></i>
+        <img src="https://somoorish.com.au/cdn/shop/files/Black_and_Yellow_Simple_Bold_Pregnant_Driver_On_Board_Icon_Landscape_Rectangle_Sticker.png?v=1741596974&width=240"
+            alt="">
+        <i id="user" class="fa-regular fa-user"></i>
+        <i id="cart" class="fa-solid fa-cart-shopping"></i>
+    </div>
+    <div class="list">
+        <ul class="parent">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Shop</a>
+                <ul class="child">
+                    <li><a href="#">Dubai Chocolate</a></li>
+                    <li><a href="#">Chocolate Delight</a></li>
+                    <li><a href="#">All Around</a></li>
+                    <li><a href="#">Freeze Dried</a></li>
+                    <li><a href="#">Chocolate Bar</a></li>
+                    <li><a href="#">Rocky Road</a></li>
+                    <li><a href="#">Jelly & Bullets</a></li>
+                    <li><a href="#">Pretzels & Cluster</a></li>
+                    <li><a href="#">Shards</a></li>
+                </ul>
+            </li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+        <div>
+            <img class="img1"
+                src="https://somoorish.com.au/cdn/shop/files/Main_Banner_1920x840_4388b72e-6c16-4149-830e-1eaaf40c1c6f.jpg?v=1747462579&width=2000"
+                alt="">
+        </div>
+        <div class="box">
+            <h2>Taste Our Delicious Chocolate</h2>
+            <input class="submit" type="submit" value="SHOP NOW">
+        </div>
+    </div>
+    <h1 class="title">Featured Products</h1>
+    <div class="products">
+        <div>
+            <img src="https://somoorish.com.au/cdn/shop/files/RaspberryandShortbread-MilkChocolate.jpg?v=1741867078&width=360"
+                alt="">
+            <a href="#"> Raspberry and Shortbread- Milk Chocolate</a><br>
+            <p>$ 11.99</p>
+            <input type="submit" value="Add to cart">
+        </div>
+        <div>
+            <img src="https://somoorish.com.au/cdn/shop/files/TurkishDelight-Milk_DarkChocolate.jpg?v=1741865599&width=360"
+                alt="">
+            <a href="#"> Turkish Delight - Milk_Dark Chocolate </a><br>
+            <p>$ 11.99</p>
+            <input type="submit" value="Add to cart">
+        </div>
+        <div>
+            <img src="https://somoorish.com.au/cdn/shop/files/Vegan-DarkChocolate_NA.jpg?v=1741867203&width=360"
+                alt="">
+            <a href="#"> Vegen - Dark Chocolate</a><br>
+            <p>$ 11.99</p>
+            <input type="submit" value="Add to cart">
+        </div>
+        <div>
+            <img src="https://somoorish.com.au/cdn/shop/files/RaspberryandPopcornCaramel-MilkChocolate.jpg?v=1741866981&width=360"
+                alt="">
+            <a href="#"> Raspberry and Popcorn Caramel - Milk Chocolate</a><br>
+            <p>$ 11.99</p>
+            <input type="submit" value="Add to cart">
+        </div>
+    </div>
+    <div class="products">
+        <div>
+            <img src="https://somoorish.com.au/cdn/shop/files/SaltedCaramelandPeanut-MilkChocolate.jpg?v=1741867137&width=360"
+                alt="">
+            <a href="#"> Salted Caramel and Peanut - Milk Chocolate</a><br>
+            <p>$ 11.99</p>
+            <input type="submit" value="Add to cart">
+        </div>
+        <div>
+            <img src="https://somoorish.com.au/cdn/shop/files/Pepermint-DarkChocolate.jpg?v=1741866436&width=360"
+                alt="">
+            <a href="#"> Pepermit - Dark Chocolate </a><br>
+            <p>$ 11.99</p>
+            <input type="submit" value="Add to cart">
+        </div>
+        <div>
+            <img src="https://somoorish.com.au/cdn/shop/files/OrangeandCranberry_GF_-DarkChocolate.jpg?v=1741866176&width=360"
+                alt="">
+            <a href="#"> Orange and Craberry - Dark Chocolate</a><br>
+            <p>$ 11.99</p>
+            <input type="submit" value="Add to cart">
+        </div>
+        <div>
+            <img src="https://somoorish.com.au/cdn/shop/files/Liquorice-MilkChocolate.jpg?v=1741866020&width=360"
+                alt="">
+            <a href="#">Liquorice - Milk Chocolate</a><br>
+            <p>$ 11.99</p>
+            <input type="submit" value="Add to cart">
+        </div>
+    </div>
+    <div class="footer">
+        <h1>Subscribe to our emails</h1>
+        <p>Be the first to know about new collections and exclusive offers.</p>
+        <input class="mail" type="text" placeholder="Email"><br>
+        <input class="sub" type="submit" value="Follow on Shop">
+    </div>
+</body>
+</html>
